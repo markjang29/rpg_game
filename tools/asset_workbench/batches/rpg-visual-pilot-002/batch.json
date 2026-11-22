@@ -1,0 +1,76 @@
+{
+ "schema_version": 1,
+ "batch_id": "RPG-VISUAL-PILOT-002",
+ "status": "prepared_not_generated",
+ "scope": "batch-1 반려 4종 보완 재도전(배경2·방패2); 정식 채택 별도",
+ "source_contract": {
+  "repository": "markjang29/rpg_game",
+  "path": "tools/asset_workbench/app.py",
+  "endpoint": "POST /api/generate",
+  "model": "nai-diffusion-4-5-full"
+ },
+ "budget": {
+  "initial_requests": 4,
+  "max_corrective_requests": 2,
+  "concurrency": 1,
+  "paid_anlas_allowed": false,
+  "automatic_quota_reset_allowed": false
+ },
+ "target": {
+  "technically_valid_candidates": 3
+ },
+ "lessons_from_batch_001": [
+  "부정어(no trident)가 오히려 대상을 소환 — 긍정 구도만 서술",
+  "배경은 중앙 비움·실외 명시로 UI 가림 방지"
+ ],
+ "jobs": [
+  {
+   "job_id": "RPG-VISUAL-PILOT-002-01",
+   "slot": "training-yard",
+   "label": "연습 마당(실외·중앙 비움)",
+   "status": "prepared",
+   "request": {
+    "type": "WLD",
+    "style": "illust",
+    "extra": "an empty outdoor stone training yard, flat open packed-earth center completely clear for UI, low boundary wall and muted mint lamps at the edges, wide angle, evening light",
+    "seed": 26112201
+   }
+  },
+  {
+   "job_id": "RPG-VISUAL-PILOT-002-02",
+   "slot": "camp-clearing",
+   "label": "대기 야영지(열린 공간)",
+   "status": "prepared",
+   "request": {
+    "type": "WLD",
+    "style": "illust",
+    "extra": "a wide open woodland camp clearing, grassy empty center for UI, one small warm lantern at the left edge, dusk sky, slate stones, calm",
+    "seed": 26112202
+   }
+  },
+  {
+   "job_id": "RPG-VISUAL-PILOT-002-03",
+   "slot": "guard-aura",
+   "label": "방어 오라(긍정 구도 재도전)",
+   "status": "prepared",
+   "request": {
+    "type": "EFX",
+    "style": "illust",
+    "extra": "a single symmetrical rounded dome of soft jade green light, thin silver outline, calm protective glow, centered, plain dark background",
+    "seed": 26112203
+   }
+  },
+  {
+   "job_id": "RPG-VISUAL-PILOT-002-04",
+   "slot": "round-buckler",
+   "label": "원형 방패(긍정 구도 재도전)",
+   "status": "prepared",
+   "request": {
+    "type": "WPN",
+    "style": "illust",
+    "extra": "a flat circular round shield seen straight on, slate gray metal disc, polished silver rim, small mint dome boss at the center, perfectly symmetrical, centered, plain dark background",
+    "seed": 26112204
+   }
+  }
+ ]
+}

@@ -34,7 +34,9 @@
     "style": "illust",
     "extra": "an empty outdoor stone training yard, flat open packed-earth center completely clear for UI, low boundary wall and muted mint lamps at the edges, wide angle, evening light",
     "seed": 26112201
-   }
+   },
+   "artifact_ref": null,
+   "review_ref": null
   },
   {
    "job_id": "RPG-VISUAL-PILOT-002-02",
@@ -46,7 +48,9 @@
     "style": "illust",
     "extra": "a wide open woodland camp clearing, grassy empty center for UI, one small warm lantern at the left edge, dusk sky, slate stones, calm",
     "seed": 26112202
-   }
+   },
+   "artifact_ref": null,
+   "review_ref": null
   },
   {
    "job_id": "RPG-VISUAL-PILOT-002-03",
@@ -58,7 +62,9 @@
     "style": "illust",
     "extra": "a single symmetrical rounded dome of soft jade green light, thin silver outline, calm protective glow, centered, plain dark background",
     "seed": 26112203
-   }
+   },
+   "artifact_ref": null,
+   "review_ref": null
   },
   {
    "job_id": "RPG-VISUAL-PILOT-002-04",
@@ -70,7 +76,9 @@
     "style": "illust",
     "extra": "a flat circular round shield seen straight on, slate gray metal disc, polished silver rim, small mint dome boss at the center, perfectly symmetrical, centered, plain dark background",
     "seed": 26112204
-   }
+   },
+   "artifact_ref": null,
+   "review_ref": null
   }
  ]
 }

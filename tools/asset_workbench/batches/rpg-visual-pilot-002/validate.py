@@ -18,8 +18,8 @@ assert values["MODEL"] == batch["source_contract"]["model"] == "nai-diffusion-4-
 assert batch["budget"]["concurrency"] == 1
 assert batch["budget"]["paid_anlas_allowed"] is False
 assert len(batch["jobs"]) == batch["budget"]["initial_requests"]
-assert len({j["job_id"] for j in batch["jobs"]}) == 12
-assert len({j["request"]["seed"] for j in batch["jobs"]}) == 12
+assert len({j["job_id"] for j in batch["jobs"]}) == len(batch["jobs"])
+assert len({j["request"]["seed"] for j in batch["jobs"]}) == len(batch["jobs"])
 for job in batch["jobs"]:
     request = job["request"]
     assert set(request) == {"type", "style", "extra", "seed"}
